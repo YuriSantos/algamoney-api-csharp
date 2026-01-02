@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "AlgamoneyApi.Domain/1.0.0": {
+        "runtime": {
+          "AlgamoneyApi.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AlgamoneyApi.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

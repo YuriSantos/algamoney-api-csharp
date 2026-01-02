@@ -1,0 +1,15 @@
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\obj\Debug\net9.0\AlgamoneyApi.Application.csproj.AssemblyReference.cache
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\obj\Debug\net9.0\AlgamoneyApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\obj\Debug\net9.0\AlgamoneyApi.Application.AssemblyInfoInputs.cache
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\obj\Debug\net9.0\AlgamoneyApi.Application.AssemblyInfo.cs
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\obj\Debug\net9.0\AlgamoneyApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\bin\Debug\net9.0\AlgamoneyApi.Application.deps.json
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\bin\Debug\net9.0\AlgamoneyApi.Application.dll
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\bin\Debug\net9.0\AlgamoneyApi.Application.pdb
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\bin\Debug\net9.0\AlgamoneyApi.Domain.dll
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\bin\Debug\net9.0\AlgamoneyApi.Domain.pdb
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\obj\Debug\net9.0\Algamone.B064A733.Up2Date
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\obj\Debug\net9.0\AlgamoneyApi.Application.dll
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\obj\Debug\net9.0\refint\AlgamoneyApi.Application.dll
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\obj\Debug\net9.0\AlgamoneyApi.Application.pdb
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Application\obj\Debug\net9.0\ref\AlgamoneyApi.Application.dll

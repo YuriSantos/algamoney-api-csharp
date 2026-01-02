@@ -1,0 +1,6 @@
+@AlgamoneyApi.Api_HostAddress = http://localhost:5184
+
+GET {{AlgamoneyApi.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

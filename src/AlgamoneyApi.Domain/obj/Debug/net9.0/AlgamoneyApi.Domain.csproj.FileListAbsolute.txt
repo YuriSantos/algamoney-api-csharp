@@ -1,0 +1,11 @@
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Domain\bin\Debug\net9.0\AlgamoneyApi.Domain.deps.json
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Domain\bin\Debug\net9.0\AlgamoneyApi.Domain.dll
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Domain\bin\Debug\net9.0\AlgamoneyApi.Domain.pdb
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Domain\obj\Debug\net9.0\AlgamoneyApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Domain\obj\Debug\net9.0\AlgamoneyApi.Domain.AssemblyInfoInputs.cache
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Domain\obj\Debug\net9.0\AlgamoneyApi.Domain.AssemblyInfo.cs
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Domain\obj\Debug\net9.0\AlgamoneyApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Domain\obj\Debug\net9.0\AlgamoneyApi.Domain.dll
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Domain\obj\Debug\net9.0\refint\AlgamoneyApi.Domain.dll
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Domain\obj\Debug\net9.0\AlgamoneyApi.Domain.pdb
+C:\Users\yuris\IdeaProjects\algamoney-api-dotnet\src\AlgamoneyApi.Domain\obj\Debug\net9.0\ref\AlgamoneyApi.Domain.dll
